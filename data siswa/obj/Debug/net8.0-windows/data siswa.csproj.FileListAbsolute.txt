@@ -1,0 +1,16 @@
+D:\XI PPLG2\MK2 B\data siswa\data siswa\bin\Debug\net8.0-windows\data siswa.exe
+D:\XI PPLG2\MK2 B\data siswa\data siswa\bin\Debug\net8.0-windows\data siswa.deps.json
+D:\XI PPLG2\MK2 B\data siswa\data siswa\bin\Debug\net8.0-windows\data siswa.runtimeconfig.json
+D:\XI PPLG2\MK2 B\data siswa\data siswa\bin\Debug\net8.0-windows\data siswa.dll
+D:\XI PPLG2\MK2 B\data siswa\data siswa\bin\Debug\net8.0-windows\data siswa.pdb
+D:\XI PPLG2\MK2 B\data siswa\data siswa\obj\Debug\net8.0-windows\data_siswa.Form1.resources
+D:\XI PPLG2\MK2 B\data siswa\data siswa\obj\Debug\net8.0-windows\data siswa.csproj.GenerateResource.cache
+D:\XI PPLG2\MK2 B\data siswa\data siswa\obj\Debug\net8.0-windows\data siswa.GeneratedMSBuildEditorConfig.editorconfig
+D:\XI PPLG2\MK2 B\data siswa\data siswa\obj\Debug\net8.0-windows\data siswa.AssemblyInfoInputs.cache
+D:\XI PPLG2\MK2 B\data siswa\data siswa\obj\Debug\net8.0-windows\data siswa.AssemblyInfo.cs
+D:\XI PPLG2\MK2 B\data siswa\data siswa\obj\Debug\net8.0-windows\data siswa.csproj.CoreCompileInputs.cache
+D:\XI PPLG2\MK2 B\data siswa\data siswa\obj\Debug\net8.0-windows\data siswa.dll
+D:\XI PPLG2\MK2 B\data siswa\data siswa\obj\Debug\net8.0-windows\refint\data siswa.dll
+D:\XI PPLG2\MK2 B\data siswa\data siswa\obj\Debug\net8.0-windows\data siswa.pdb
+D:\XI PPLG2\MK2 B\data siswa\data siswa\obj\Debug\net8.0-windows\data siswa.genruntimeconfig.cache
+D:\XI PPLG2\MK2 B\data siswa\data siswa\obj\Debug\net8.0-windows\ref\data siswa.dll
